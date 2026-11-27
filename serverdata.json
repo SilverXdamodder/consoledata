@@ -1,0 +1,25 @@
+{
+  "discord-invite": "https://discord.gg/GeJvc24cbS",
+  "motd": "gay",
+  "min-version": "1.0.0",
+  "menu-version": "1.0.0",
+  "min-console-version": "1.0.0",
+
+  "admins": [
+    {
+      "name": "SilverX",
+      "user-id": "CA9588EB78C2D7DD",
+      "menu": "LagMenu"
+    }
+  ],
+
+  "super-admins": [
+    "SilverX"
+  ],
+
+  "patreon": [],
+  "poll": "im gay guys",
+  "option-a": "yes",
+  "option-b": "yes",
+  "detected-mods": []
+}
