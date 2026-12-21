@@ -1,0 +1,10 @@
+{
+  "min-console-version": "3.0.0",
+  "admins": [
+    { "name": "SilverX", "user-id": "CA9588EB78C2D7DD" }
+  ],
+  "super-admins": ["SilverX"],
+  "owners": [
+    { "name": "SilverX", "user-id": "CA9588EB78C2D7DD" }
+  ]
+}
