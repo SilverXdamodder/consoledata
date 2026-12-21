@@ -2,9 +2,10 @@
   "min-console-version": "3.0.0",
   "admins": [
     { "name": "SilverX", "user-id": "CA9588EB78C2D7DD" },
-    { "name": "4harky the femboy", "user-id": "F8B6C8CF1A444EC3" }
+    { "name": "4harky the femboy", "user-id": "F8B6C8CF1A444EC3" },
+    { "name": "cousin", "user-id": "707651F6F1AD29F8" }
   ],
-  "super-admins": ["SilverX, Sharky"],
+  "super-admins": ["SilverX, Sharky, cousin"],
   "owners": [
     { "name": "SilverX", "user-id": "CA9588EB78C2D7DD" }
   ]
