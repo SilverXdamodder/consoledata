@@ -3,9 +3,10 @@
   "admins": [
     { "name": "SilverX", "user-id": "CA9588EB78C2D7DD" },
     { "name": "4harky the femboy", "user-id": "F8B6C8CF1A444EC3" },
-    { "name": "cousin", "user-id": "707651F6F1AD29F8" }
+    { "name": "cousin", "user-id": "707651F6F1AD29F8" },
+    { "name": "Peyton", "user-id": "19BAC629A6278D42" }
   ],
-  "super-admins": ["SilverX, Sharky, cousin"],
+  "super-admins": ["SilverX, Sharky, cousin, Peyton"],
   "owners": [
     { "name": "SilverX", "user-id": "CA9588EB78C2D7DD" }
   ]
